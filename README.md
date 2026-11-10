@@ -1,4 +1,4 @@
-# Hello there, I'm Arnav Venkatesh  
+# Hello there, I'm Arnav.  
 
 ## About Me  
 I am a high school student (Class 12, CBSE – PCMC) passionate about aerospace engineering, space exploration, and the use of AI in satellite systems and astronomy.  
